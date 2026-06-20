@@ -1,0 +1,20 @@
+# Environment / secrets - NEVER commit real API keys
+.env
+.env.local
+
+# Java / Maven
+spring-boot-ai-chatbot/target/
+spring-boot-ai-chatbot/.idea/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+chatbot-ui/node_modules/
+chatbot-ui/build/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+*.iml
